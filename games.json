@@ -1,0 +1,34 @@
+[
+  {
+    "id": "krillion-unlimited",
+    "title": "Krillion Unlimited",
+    "category": "Trivia",
+    "description": "Dive deeper into the ocean by giving the rarest valid answers to open trivia prompts before time runs out.",
+    "iframeUrl": "https://playdaily.org/krillion",
+    "thumbnail": "🌊"
+  },
+  {
+    "id": "2048",
+    "title": "2048",
+    "category": "Puzzle",
+    "description": "Slide numbered tiles on a grid to combine them and create a tile with the number 2048.",
+    "iframeUrl": "https://play2048.co/",
+    "thumbnail": "🔢"
+  },
+  {
+    "id": "hextris",
+    "title": "Hextris",
+    "category": "Arcade",
+    "description": "Fast-paced puzzle game inspired by Tetris. Rotate the hexagon to match falling colored bars.",
+    "iframeUrl": "https://hextris.io/",
+    "thumbnail": "⬡"
+  },
+  {
+    "id": "little-alchemy-2",
+    "title": "Little Alchemy 2",
+    "category": "Puzzle",
+    "description": "Mix basic elements like fire, water, earth, and air to discover hundreds of new items.",
+    "iframeUrl": "https://littlealchemy2.com/",
+    "thumbnail": "🧪"
+  }
+]
